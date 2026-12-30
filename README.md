@@ -552,3 +552,5 @@ Commits use conventional commit messages (`feat:`, `fix:`, `docs:`). Contributor
 *Warcraft*, *Warcraft II*, *Beyond the Dark Portal*, *Battle.net* and *Blizzard Entertainment* are trademarks or registered trademarks of Blizzard Entertainment, Inc. Tidewater is an independent project, not affiliated with, endorsed or sponsored by Blizzard. It contains no Blizzard code or game data; to play, you need your own copy of the game.
 
 License: [MPL-2.0](LICENSE). The MPQ decompressors are ported from StormLib ([MIT](licenses/StormLib-MIT.txt)). Licences of the statically included third-party code are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+<sub>Tidewater is free and will stay open source. If you'd like to say thanks for the work on it, you can [leave a tip on Ko-fi](https://ko-fi.com/nlwstein) or [sponsor me on GitHub](https://github.com/sponsors/nlwstein). It's never needed to play, and nothing is held back for supporters.</sub>
